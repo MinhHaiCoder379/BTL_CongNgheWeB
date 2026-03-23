@@ -1,0 +1,6 @@
+@PhongKhamRangHamMat_HostAddress = http://localhost:5220
+
+GET {{PhongKhamRangHamMat_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
